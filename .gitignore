@@ -1,0 +1,5 @@
+out/
+*.class
+users.txt
+.idea/
+*.iml
